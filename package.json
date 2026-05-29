@@ -1,0 +1,13 @@
+{
+  "name": "aiagentsdashboard",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace=apps/dashboard",
+    "build": "npm run build --workspace=packages/sdk && npm run build --workspace=apps/dashboard",
+    "test:sdk": "npx tsx scripts/test-agent.ts"
+  }
+}

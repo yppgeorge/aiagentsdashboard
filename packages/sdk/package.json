@@ -1,0 +1,19 @@
+{
+  "name": "@aiagents/sdk",
+  "version": "0.1.0",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "scripts": {
+    "build": "tsc"
+  },
+  "peerDependencies": {
+    "@anthropic-ai/sdk": ">=0.24.0"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.49.4"
+  },
+  "devDependencies": {
+    "@anthropic-ai/sdk": "^0.40.0",
+    "typescript": "~5.7.2"
+  }
+}
